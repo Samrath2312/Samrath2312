@@ -1,16 +1,26 @@
-## Hi there 👋
+### Hey there 👋
 
-<!--
-**Samrath2312/Samrath2312** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Samrath, a data analyst based in delhi.
 
-Here are some ideas to get you started:
+I mostly work with SQL and Python to clean, explore, and analyze datasets, and I build interactive dashboards to tell clear stories with data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+This is where I upload my data analysis projects, SQL queries, and visualization case studies.
+
+This is a fresh profile where I'll be uploading some smaller projects, experiments, and things I'm currently working on. Everything here is built from scratch; no copy/paste templates.
+
+---
+
+### Tools & Tech
+
+- **Languages & Querying:** Python (Pandas, NumPy), SQL
+- **Visualization:** Power BI, Tableau, Matplotlib, Seaborn
+- **Spreadsheets & Environments:** Excel, Jupyter Notebooks, Git & GitHub
+
+---
+
+### A Bit About Me
+
+- 🍵 coffee person
+- 🎬 Into anime — Black clover is a favorite
+- 🔍 Always learning new statistical methods and visualization techniques
+- 🎯 Focused on building clean, reproducible, and easy-to-understand reports
